@@ -12,19 +12,11 @@
 
 ## 安装
 
-克隆仓库后，在 PowerShell 中运行：
+使用 Skills CLI 安装：
 
 ```powershell
-.\src\install_skill.ps1
+npx skills add GODGOD126/daily-bookcast@daily-bookcast -g -y
 ```
-
-脚本会把 Skill 安装到：
-
-```text
-C:\Users\你的用户名\.codex\skills\daily-bookcast
-```
-
-如果设置了 `CODEX_HOME`，安装脚本会自动使用 `$env:CODEX_HOME\skills`。
 
 安装完成后，请新建一个 Codex 任务或重新加载 Skill 列表。
 
@@ -44,34 +36,17 @@ $daily-bookcast 《思考，快与慢》
 
 最终回复只交付听书稿正文，不展示研究过程、评分或内部检查信息。
 
-## 项目结构
+## 仓库内容
 
 ```text
-skills/daily-bookcast/   Skill 本体、写作规范、核验规则和检查脚本
-src/install_skill.ps1    Windows 安装脚本
-tests/                   自动化测试与评估工具
+skills/daily-bookcast/
+├── SKILL.md             Skill 的核心执行流程
+├── agents/openai.yaml   中文显示名称和默认调用提示
+├── references/          写作风格、题材结构、事实核验和质量规范
+└── scripts/             生成过程中的计时、格式和完整性检查
 ```
 
-## 开发与验证
-
-Skill 运行时只依赖 Python 标准库。开发测试需要 Python 3.11 或更高版本。
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements-dev.txt
-python -m pytest -q
-python -m ruff check .
-```
-
-如果本机安装了 Codex 自带的 `skill-creator`，还可以运行官方结构校验：
-
-```powershell
-$env:PYTHONUTF8 = '1'
-python "$env:USERPROFILE\.codex\skills\.system\skill-creator\scripts\quick_validate.py" skills\daily-bookcast
-```
-
-当前版本已通过 43 项自动化测试和六类书籍盲测；六篇正式验收稿均在 480 秒内生成，并通过格式、事实与完整度门槛。
+这个公开仓库只提供观众实际安装和调用所需的 Skill 文件，不包含内部参考语料、研发测试工具、历史测试稿或个人生成的文稿。
 
 ## 内容与安全边界
 

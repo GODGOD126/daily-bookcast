@@ -14,4 +14,6 @@ dist/
 books/
 example.txt
 analysis/
-tests/runs/
+src/
+tests/
+requirements-dev.txt
