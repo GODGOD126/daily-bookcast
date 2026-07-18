@@ -1,0 +1,45 @@
+{
+  "book": {
+    "title": "",
+    "author": "",
+    "genre": ""
+  },
+  "fact_check_passed": false,
+  "hard_vetoes": [],
+  "dimensions": {
+    "factual_accuracy": {
+      "score": 0,
+      "evidence": []
+    },
+    "core_coverage": {
+      "score": 0,
+      "evidence": []
+    },
+    "genre_structure": {
+      "score": 0,
+      "evidence": []
+    },
+    "tts_orality": {
+      "score": 0,
+      "evidence": []
+    },
+    "engagement": {
+      "score": 0,
+      "evidence": []
+    },
+    "coherence": {
+      "score": 0,
+      "evidence": []
+    },
+    "information_density": {
+      "score": 0,
+      "evidence": []
+    },
+    "style_match": {
+      "score": 0,
+      "evidence": []
+    }
+  },
+  "highest_impact_failure": "",
+  "recommended_skill_change": ""
+}

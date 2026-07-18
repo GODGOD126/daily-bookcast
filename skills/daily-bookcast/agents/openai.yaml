@@ -1,0 +1,4 @@
+interface:
+  display_name: "每天听本书"
+  short_description: "把任意一本书写成有故事感且适合直接收听的中文长篇逐字稿"
+  default_prompt: "请使用 $daily-bookcast，把《思考，快与慢》写成一篇适合直接收听的中文听书稿。"

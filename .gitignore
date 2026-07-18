@@ -1,0 +1,17 @@
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# 私人文稿与内部研发材料
+books/
+example.txt
+analysis/
+tests/runs/
