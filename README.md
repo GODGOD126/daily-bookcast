@@ -40,7 +40,7 @@ $daily-bookcast 《思考，快与慢》
 
 听书稿可以复制到「自听」，在 iPhone 或 iPad 本地生成音频。已有自己有权使用的 EPUB？也可以直接导入电子书，从目录选一章开始听。不用等整篇生成，出门后能锁屏听，下次打开还能接着听。不按字数收费，无订阅。App 不提供书库，也不是使用本 Skill 的必需工具。
 
-[试听并下载示例 EPUB](https://mylisten.vibestation.cn/guides/iphone-epub-audiobook/) · [在中国大陆 App Store 下载自听](https://apps.apple.com/cn/app/id6790382144)
+[试听并下载示例 EPUB](https://mylisten.vibestation.cn/guides/iphone-epub-audiobook/) · [在中国大陆 App Store 下载自听](https://apps.apple.com/cn/app/id6790382144?pt=129117982&ct=cn_epub_bookcast&mt=8)
 
 ## 仓库内容
 
